@@ -1,0 +1,1 @@
+[**SuperVisor Frontend Service**](https://github.com/t0xic0der/supervisor-frontend-service/) by [**t0xic0der**](https://github.com/t0xic0der/) - Give stars if you find the repository useful and fork to contribute
