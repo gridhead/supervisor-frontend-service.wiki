@@ -47,6 +47,11 @@ You may run SuperVisor Frontend Service as an application on Generic PC with eit
 - **Start** the binary and set the port value.
   ```
   $ ./svfrontend.x86_64 -port 9696
+  [ ✓ ] SuperVisor Frontend Service v1.0.1
+        © 2019-2020 Akashdeep Dhar <t0xic0der@fedoraproject.org>
+  
+  [ i ] Attempting frontend serve at port number 9696
+        Press Ctrl+C to exit
   ```
   This serves the frontend at port 9696 and makes it accessible via IPv4 and IPv6 addresses.
 - Open up a browser in a device reachable to your frontend server and visit `http://<IP-ADDRESS>:9696/` to get started.
@@ -83,7 +88,7 @@ You may run SuperVisor Frontend Service as an application on Generic PC with eit
   [ ✓ ] SuperVisor Frontend Service v1.0.1
         © 2019-2020 Akashdeep Dhar <t0xic0der@fedoraproject.org>
   
-  [ i ] About  $ ./svfrontend.x86_64 -help
+  [ i ] About
         An intuitive remotely-accessible system performance 
         monitoring and task management tool for servers and 
         headless Raspberry Pi setups
@@ -91,6 +96,11 @@ You may run SuperVisor Frontend Service as an application on Generic PC with eit
 - **Start** the binary and set the port value.
   ```
   $ go run main.go -port 9696
+  [ ✓ ] SuperVisor Frontend Service v1.0.1
+        © 2019-2020 Akashdeep Dhar <t0xic0der@fedoraproject.org>
+  
+  [ i ] Attempting frontend serve at port number 9696
+        Press Ctrl+C to exit
   ```
   This serves the frontend at port 9696 and makes it accessible via IPv4 and IPv6 addresses.
 - Open up a browser in a device reachable to your frontend server and visit `http://<IP-ADDRESS>:9696/` to get started.
