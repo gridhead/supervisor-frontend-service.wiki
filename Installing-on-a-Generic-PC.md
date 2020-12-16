@@ -4,7 +4,7 @@ The x86_64 instruction set is considered when talking about Generic PC. Both the
 ## Executing as an application
 You may run SuperVisor Frontend Service as an application on Generic PC with either of the following two ways.
 
-### Using the packaged releases
+### Using the release
 - Download the latest archive from the [**releases**](https://github.com/t0xic0der/supervisor-frontend-service/releases) page.
 - Extract the archive to a folder of your choice and navigate into the said location.
 - Make the binary **executable** by running  
@@ -95,3 +95,6 @@ You may run SuperVisor Frontend Service as an application on Generic PC with eit
   This serves the frontend at port 9696 and makes it accessible via IPv4 and IPv6 addresses.
 - Open up a browser in a device reachable to your frontend server and visit `http://<IP-ADDRESS>:9696/` to get started.
 - When done tinkering, **stop** the SuperVisor Frontend Service by pressing **`[Ctrl+C]`**.
+
+## Executing as a service
+With minor customizations to the instructions provided [here](https://linuxconfig.org/how-to-automatically-execute-shell-script-at-startup-boot-on-systemd-linux), the frontend service can be installed as a system service.
