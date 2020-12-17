@@ -36,6 +36,9 @@ The following devices were tested for support.
 
 I could not test on other single-board computers from Raspberry Pi Foundation and from other providers because I do not own them. Many distributions in the likes of Fedora ARM, were left untested but as long as you can get `go` on your installation - SuperVisor Frontend Service is most likely going to work.
 
+## Consider installation using Docker Compose
+Should you have devices with system architectures like `386`, `armv6`, `armhf`, `ppc64le`, `s390x`.
+
 ## Executing as an application
 You may run SuperVisor Frontend Service as an application on Raspberry Pi with either of the following two ways.
 
