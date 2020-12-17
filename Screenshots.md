@@ -1,17 +1,40 @@
-### Dashboard
-![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/dashbord.png)
+Dark mode is powered by [Dark Reader](https://darkreader.org/). Extra care has been taken to ensure graph colours adapt to the dark palette.
 
-### CPU and Memory Information (Dark mode provided by provided by [Dark Reader](https://darkreader.org/))
-![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/darkcpmm.png)
+### Login modal
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/1_loginmod.png)
 
-### Process Listing
-![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/proclist.png)
+### Device overview
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/2_overview.png)
 
-### Process Information
-![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/procinfo.png)
+### Performance insights
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/3_insights.png)
 
-### Disk Usage Information
-![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/diskusej.png)
+### Process listing
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/4_proclist.png)
 
-### Sensors Data
-![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/thrmimej.png)
+### Process information
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/5_procinfo.png)
+
+### CPU usage
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/6_cpuuperc.png)
+
+### CPU clock cycles
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/7_cpuucloc.png)
+
+### Memory usage
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/8_memoperc.png)
+
+### Battery percentage
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/9_battperc.png)
+
+### Disk usage
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/10_diskusej.png)
+
+### Disk partitions
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/11_diskpart.png)
+
+### Thermal performance
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/12_thrmperf.png)
+
+### Network addresses
+![](https://github.com/t0xic0der/supervisor-frontend-service/blob/master/pictures/13_netwaddr.png)
