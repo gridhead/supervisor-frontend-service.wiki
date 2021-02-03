@@ -1,3 +1,5 @@
+These are the screenshots of the legacy version of this web application.
+
 Dark mode is powered by [Dark Reader](https://darkreader.org/). Extra care has been taken to ensure graph colours adapt to the dark palette.
 
 ### Login modal
