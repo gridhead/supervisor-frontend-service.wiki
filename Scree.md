@@ -1,1 +1,0 @@
-These are the screenshots of the modern version of this web application.
