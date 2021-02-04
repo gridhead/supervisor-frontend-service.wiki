@@ -16,6 +16,7 @@
   ```
 - Now that the project dependencies are fetched and installed, **Learn** about the usage of the frontend server.
   ```shell script
+  (venv) $ python3 main.py --help 
   Usage: main.py [OPTIONS]
   
   Options:
