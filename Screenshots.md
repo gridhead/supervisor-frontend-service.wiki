@@ -9,6 +9,17 @@ These are the screenshots of the modern version of this web application.
 ### Docker station
 ![](https://github.com/t0xic0der/supervisor-frontend-service/blob/container-monitoring/pictures/modernpc/10_dockstat.png)
 
+### Host system
+
+  - #### Hardware statistics
+    ![](https://github.com/t0xic0der/supervisor-frontend-service/blob/container-monitoring/pictures/modernpc/03_systdata.png)
+
+  - #### Process listing 
+    ![](https://github.com/t0xic0der/supervisor-frontend-service/blob/container-monitoring/pictures/modernpc/04_proclist.png)
+
+  - #### Process control
+    ![](https://github.com/t0xic0der/supervisor-frontend-service/blob/container-monitoring/pictures/modernpc/15_procinfo.png)
+
 ### Containers
 
   - #### Listing 
