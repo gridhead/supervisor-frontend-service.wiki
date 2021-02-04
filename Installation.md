@@ -28,8 +28,8 @@
 - **Start** the server by setting the port value and selecting the IP version.
   ```
   (venv) $ python3 main.py -p 9696 -6 
-   * SuperVisor Frontend Service v1.0.2
-   * Port number    : 8989
+   * SuperVisor Frontend Service v1.1.0-beta
+   * Port number    : 9696
    * IP version     : 4
    * Logs state     : Errors only
    * Serving Flask app "main" (lazy loading)
