@@ -41,7 +41,7 @@
   ```
   This serves the frontend at port 9696 and makes it accessible via IPv4 and IPv6 addresses.
 - Open up a browser in a device reachable to your frontend server and visit `http://<IP-ADDRESS>:9696/` to get started.
-- Enter the synchronization URI and passcode you would receive, once you are done setting up the [SuperVisor Driver Service](https://github.com/t0xic0der/supervisor-driver-service/wiki).
+- Enter the synchronization URI, termsocket URI and passcode you would receive, once you are done setting up the [SuperVisor Driver Service](https://github.com/t0xic0der/supervisor-driver-service/wiki).
 - When done tinkering, **stop** the SuperVisor Frontend Service by pressing **`[Ctrl+C]`**.
 - Deactivate the virtual environment by executing the following command.
   ```shell script
