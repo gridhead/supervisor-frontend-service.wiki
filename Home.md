@@ -49,7 +49,7 @@ service startup.
 ## Table of contents
 1. [Home](https://github.com/t0xic0der/supervisor-frontend-service/wiki)
 2. [Installation](https://github.com/t0xic0der/supervisor-frontend-service/wiki/Installation)
-3. [Download releases](https://github.com/t0xic0der/supervisor-frontend-service/releases)
+3. [Obtain releases](https://github.com/t0xic0der/supervisor-frontend-service/releases)
 4. [SuperVisor Driver Service](https://github.com/t0xic0der/supervisor-driver-service)
 
 ## Contribute
