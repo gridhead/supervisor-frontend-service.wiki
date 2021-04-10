@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="15%" src="https://raw.githubusercontent.com/t0xic0der/supervisor-frontend-service/container-monitoring/pictures/mainicon.svg" />
+  <img width="15%" src="https://raw.githubusercontent.com/t0xic0der/supervisor-frontend-service/8ef30b5bcdc17496cfafb438837e517657ce8c27/pictures/mainicon.svg" />
 </p>
 
 <h1 align="center">SuperVisor</h1>
@@ -41,6 +41,7 @@ service startup.
 - Active container performance monitoring using preliminaries, statistics, logging and process listing
 - Detailed image information provided using preliminaries and revision history
 - Preliminaries of volume and network information are also provided wherever applicable
+- Passive monitoring ready using metric storage on an intrinsic Redis server
 - Protected endpoint access with passcode and synchronization URI entry during login in web interface
 - Reworked process information modal with greater details and management controls
 - Sessions restricted to single tab to allow multiple endpoint connections in the same browser window
